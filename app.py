@@ -15,7 +15,7 @@ from sklearn.metrics import (
 
 st.set_page_config(
     page_title="MachineGuard AI",
-    page_icon="⚙️",
+    page_icon="*",
     layout="wide"
 )
 
